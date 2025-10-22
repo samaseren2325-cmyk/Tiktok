@@ -14,10 +14,10 @@ from fastapi.responses import FileResponse, HTMLResponse, JSONResponse
 # ============================
 # إعدادات JSONBin والمفتاح السري للمشرف
 # ============================
-JSONBIN_ID = os.environ.get("68f4d627ae596e708f1c952a")
-JSONBIN_KEY = os.environ.get("$2a$10$BV..TadGPZnl8Hs6rUs4h.kJFEnRDmK6YPqd8onbIEhfCKSixLI66")
+JSONBIN_ID = "68f4ef18ae596e708f1cc0d9"
+JSONBIN_KEY = "$2a$10$BV..TadGPZnl8Hs6rUs4h.kJFEnRDmK6YPqd8onbIEhfCKSixLI66"
 JSONBIN_BASE = f"https://api.jsonbin.io/v3/b/{JSONBIN_ID}"
-ADMIN_SECRET_KEY = os.environ.get("RESIS_TIK_PRO1")
+ADMIN_SECRET_KEY = "RESIS_TIK_PRO1"
 
 if not ADMIN_SECRET_KEY:
     raise ValueError("⛔️ خطأ فادح: متغير البيئة ADMIN_SECRET_KEY غير معين.")
